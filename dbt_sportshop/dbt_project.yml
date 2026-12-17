@@ -4,6 +4,7 @@ config-version: 2
 profile: 'sportshop'
 
 model-paths: ["models"]
+
 macro-paths: ["macros"]
 test-paths: ["tests"]
 target-path: "target"
