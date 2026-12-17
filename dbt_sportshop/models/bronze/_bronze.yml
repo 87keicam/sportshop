@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: brz_customers
+    description: 1:1 append-only copy of RAW.CUSTOMERS.
+  - name: brz_products
+    description: 1:1 append-only copy of RAW.PRODUCTS.
+  - name: brz_orders
+    description: 1:1 append-only copy of RAW.ORDERS.
+  - name: brz_order_items
+    description: 1:1 append-only copy of RAW.ORDER_ITEMS.

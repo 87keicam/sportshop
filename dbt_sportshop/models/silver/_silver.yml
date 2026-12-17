@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: slv_customers
+    description: One row per customer, latest version. Types cast, text trimmed, email lower-case.
+  - name: slv_products
+    description: One row per product, latest version. list_price is NUMBER(10,2).
+  - name: slv_orders
+    description: One row per order, latest status. status is lower-case.
+  - name: slv_order_items
+    description: One row per order line. unit_price is the price paid (not the current list_price).

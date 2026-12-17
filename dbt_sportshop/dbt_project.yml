@@ -1,0 +1,19 @@
+name: 'sportshop'
+version: '1.0.0'
+config-version: 2
+profile: 'sportshop'
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  sportshop:
+    bronze:
+      +schema: BRONZE
+      +materialized: incremental
+    silver:
+      +schema: SILVER
+      +materialized: incremental

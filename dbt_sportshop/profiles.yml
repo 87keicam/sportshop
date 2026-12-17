@@ -1,0 +1,21 @@
+sportshop:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: 'not needed'
+      user: 'not needed'
+      role: ACCOUNTADMIN
+      warehouse: COMPUTE_WH_XS
+      database: SPORTSHOP_DEV
+      schema: BRONZE
+      threads: 4
+    prod:
+      type: snowflake
+      account: 'not needed'
+      user: 'not needed'
+      role: ACCOUNTADMIN
+      warehouse: COMPUTE_WH_XS
+      database: SPORTSHOP_PROD
+      schema: BRONZE
+      threads: 4
